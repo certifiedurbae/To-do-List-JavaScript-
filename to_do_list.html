@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mozilla+Headline:wdth,wght@109.3,200..700&family=Oswald:wght@200..700&family=Roboto+Slab:wght@100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+ 
+</head>
+<body>
+    <div class="container">
+        <div class="content">
+            <h2>To-Do List</h2>
+            <div class="add">
+                <input type="text" id="toDoInput" class="todo-input" placeholder="Enter your task here...">
+                <button class="add-task" onclick="addTask()">Add</button>
+            </div>
+            <div class="list">
+                <ul id="toDoList">
+                    <!-- <li  class="checked">
+                    <label class="checkbox-container">
+                        <input type="checkbox">
+                        <span>Task 1</span>
+                    </label>
+                    <div class="task-actions">
+                        <button class="edit-task" style="margin-left:10px;">Edit</button>
+                        <span class="delete-task" style="cursor:pointer; color: red; font-size:1.5em; margin-left:10px;">&times;</span>
+                    </div>
+                    </li>
+                    <li>Task 2</li>
+                    <li>Task 3</li> -->
+                </ul>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>   
+</body>
+</html>

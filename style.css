@@ -1,0 +1,179 @@
+body {
+     background: linear-gradient(to right top, #662ebe, #0073f2, #00a2fe, #00c9ee, #12ebd8) 100% 100%;
+     display: block;
+     margin: 0;
+     min-height: 100vh;
+     width: 100%;
+}
+
+.container {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: repeat(13, 1fr);
+    grid-template-rows: repeat(12, auto);
+    justify-content: center;
+}
+
+.content {
+    display: block;
+    grid-row: 5/10;
+    grid-column: 5/10;
+    background-color: aliceblue;
+    padding: 30px;
+    border-radius: 20px;
+    height: auto;
+    max-height: 650px;
+    overflow: hidden;
+}
+
+
+h2 {
+    display: flex;
+    text-align: left;
+    font-size: 2em;
+    color: black;
+    margin: 10px;
+    font-family: "Rubik", serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+}
+
+
+.add {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: lightgray;
+    height: 50px;
+    font-size: 1.2em;
+    border-radius: 30px;
+}
+
+.add-task {
+    background-color: #0073f2;
+    color: fff;
+    cursor: pointer;
+    font-size: 1.2em;
+    outline: none;
+    overflow: hidden;
+    position: relative;
+    text-align: center;
+    border-radius: 30px;
+    width: 100px;
+    height: 50px;
+    border: none;
+    font-family: "Oswald", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.add-task:hover {
+    background-color: #005bb5;
+}
+
+.task-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.edit-task {
+    background-color: #0073f2;
+    color: fff;
+    cursor: pointer;
+    font-size: 1em;
+    outline: none;
+    overflow: hidden;
+    position: relative;
+    text-align: center;
+    border-radius: 10px;
+    width: 60px;
+    height: 30px;
+    border: none;
+    font-family: "Oswald", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.edit-task:hover {
+    background-color: #005bb5;
+}
+
+.todo-input {
+    width: 100%;
+    height: 45px;
+    border-radius: 30px;
+    border: none;
+    font-size: 1em;
+    background: none;
+    color: black;
+    text-indent: 10px;
+    font-family: "Roboto Slab", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.list {
+    height: calc(100% - 120px);
+    overflow: hidden;
+    padding: 10px;
+}
+
+ul {
+    margin: 20px 0 0 0;
+    padding: 0;
+    max-height: 100%;
+    overflow-y: auto;
+}
+
+ul li {
+    list-style: none;
+    background-color: lightgray;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 1.2em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: auto;
+    font-family: "Roboto Slab", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.checkbox-container input[type="checkbox"] {
+    accent-color: #0073f2; 
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.checkbox-container span {
+    color: #222;
+    font-size: 1em;
+    word-break: break-word;     
+    white-space: pre-line;       
+    max-width: 220px;            
+    overflow: hidden;
+    text-overflow: ellipsis;     
+    display: inline-block;
+}
+
+.checked .checkbox-container {
+    text-decoration: line-through;
+    color: black;
+    opacity: 0.6;
+}
